@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bikrey — Online Shopping in BD</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="Bikrey" height="32"/>
+      </a>
+      <form id="search-form" class="search">
+        <input id="q" placeholder="Search Fashion, Electronics, Grocery..."/>
+        <button class="btn">Search</button>
+      </form>
+      <a class="btn" href="login.html">Login</a>
+      <a class="btn" href="cart.html">Cart (৳) <span id="cart-count">0</span></a>
+    </div>
+    <div class="container nav">
+      <button class="badge" onclick="resetFilter()">All</button>
+      <button class="badge" onclick="filterBy('Fashion')">Fashion</button>
+      <button class="badge" onclick="filterBy('Electronics')">Electronics</button>
+      <button class="badge" onclick="filterBy('Grocery')">Grocery</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <div>
+        <h1>Welcome to Bikrey</h1>
+        <p class="small">Your Trusted Online Shopping Platform — Pay in <strong>BDT (৳)</strong></p>
+        <div class="notice">This is a demo build. Full version will include vendor approval, orders, payments and more.</div>
+      </div>
+    </div>
+
+    <section class="grid" id="grid"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Bikrey • Fashion • Electronics • Grocery</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('#year').textContent = new Date().getFullYear();
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

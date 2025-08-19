@@ -1,0 +1,50 @@
+[
+  {
+    "id": "P1001",
+    "title": "Men's Cotton T-Shirt",
+    "category": "Fashion",
+    "price": 750,
+    "currency": "৳",
+    "rating": 4.6
+  },
+  {
+    "id": "P2001",
+    "title": "Smartphone X2 6/128GB",
+    "category": "Electronics",
+    "price": 18990,
+    "currency": "৳",
+    "rating": 4.8
+  },
+  {
+    "id": "P2002",
+    "title": "Wireless Earbuds",
+    "category": "Electronics",
+    "price": 1590,
+    "currency": "৳",
+    "rating": 4.4
+  },
+  {
+    "id": "P3001",
+    "title": "Premium Basmati Rice 5kg",
+    "category": "Grocery",
+    "price": 880,
+    "currency": "৳",
+    "rating": 4.5
+  },
+  {
+    "id": "P1002",
+    "title": "Women's Kurti",
+    "category": "Fashion",
+    "price": 1290,
+    "currency": "৳",
+    "rating": 4.2
+  },
+  {
+    "id": "P3002",
+    "title": "Sunflower Oil 2L",
+    "category": "Grocery",
+    "price": 520,
+    "currency": "৳",
+    "rating": 4.1
+  }
+]

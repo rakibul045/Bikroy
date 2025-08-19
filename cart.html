@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bikrey — Cart</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" height="32"/></a>
+      <a class="btn" href="index.html">Back to shop</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Your Cart</h2>
+    <table class="table">
+      <thead><tr><th>Product</th><th>Qty</th><th>Price</th><th>Subtotal</th></tr></thead>
+      <tbody id="cart-rows"></tbody>
+    </table>
+    <h3 style="text-align:right;margin-top:10px">Total: <span id="grand-total">৳0</span></h3>
+    <div class="notice">Checkout & payment are mocked in this demo. Full build will support SSLCommerz/bKash and order tracking.</div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
